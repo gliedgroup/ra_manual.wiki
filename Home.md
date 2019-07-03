@@ -1,1 +1,11 @@
-Welcome to the ra_manual wiki!
+# Research Assistant Manual
+
+### Table of Contents
+
+- [Getting Started]()
+
+- [Task Management]()
+
+- [Project Management]()
+
+- [Reference Codes]()
