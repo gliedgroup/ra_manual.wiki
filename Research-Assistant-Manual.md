@@ -1,5 +1,3 @@
-# Research Assistant Manual
-
 ### Table of Contents 
 
 1. Getting Started
